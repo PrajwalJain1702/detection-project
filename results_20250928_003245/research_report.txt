@@ -1,0 +1,24 @@
+
+RESEARCH DATA SUMMARY
+=====================
+Testing Session Duration: 0.1 minutes
+Total Object Detections: 29
+Unique Object Types Detected: 1
+
+PERFORMANCE METRICS:
+- Average FPS: 6.2
+- Average Processing Time: 119.5 ms
+- Total Announcements Made: 1
+- Average Objects Per Frame: 1.0
+
+MOST COMMON OBJECTS DETECTED:
+1. person: 29 detections
+
+DISTANCE ANALYSIS:
+- Total Distance Measurements: 29
+- Average Detection Distance: 66.0 cm
+
+SPATIAL DISTRIBUTION:
+- Left Zone: 0 (0.0%)
+- Center Zone: 29 (100.0%)
+- Right Zone: 0 (0.0%)
